@@ -1,5 +1,5 @@
 # Casa IoT
-Casa IoT is a simple IoT platform that allows you to view and control variables. Besides using the [casa-iot.cpotdevin.com](http://casa-iot.cpotdevin.com) website directly to view and control variables you may also connect to the platform through two other methods and the following document explains each of these.
+Casa IoT is a simple IoT platform that allows users to view and control variables. Besides using the [casa-iot.cpotdevin.com](http://casa-iot.cpotdevin.com) website directly to view and control variables you may also connect to the platform through two other methods and the following document explains each of these.
 
 ***Currently, Casa IoT only allows for variables with numeric values.***
 
